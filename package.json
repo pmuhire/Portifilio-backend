@@ -4,9 +4,9 @@
   "description": "My  Brand App APIs",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js",
+    "start": "node init && nodemon index.js",
     "test": "mocha --timeout 10000 --exit",
-    "coverage":" nyc --reporter=lcov --reporter=text npm test"
+    "coverage": " nyc --reporter=lcov --reporter=text npm test"
   },
   "keywords": [],
   "author": "Muhire Patrick",
